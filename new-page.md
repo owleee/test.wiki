@@ -1,1 +1,1 @@
-this is a new page that links back to 
+this is a new page that links back to [[Home]]
